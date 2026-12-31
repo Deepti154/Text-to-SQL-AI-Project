@@ -31,13 +31,6 @@ Users can ask questions in English, and the AI converts those questions into SQL
 5. SQL executes against the database.
 6. Results are displayed in a table.
 
-## Installation
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd Text-to-SQL-AI-Project
-pip install -r requirements.txt
-```
 
 ## Environment Variables
 
